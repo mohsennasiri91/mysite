@@ -1,0 +1,91 @@
+body {
+    background-color: #751f4e;
+    background: linear-gradient(90deg, blue, #751f4e);
+    background: radial-gradient(blue, #751f4e, yellow);
+    background: url(background.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 0;
+    margin: 0;
+}
+
+.my-box {
+    font-size: 18px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    width: 50%;
+    min-width: 420px;
+    max-width: 540px;
+    padding: 60px 30px 10px;
+    box-sizing: border-box;
+    left: 50%;
+    top: 50%;
+    border-radius: 20px;
+    position: absolute;
+    transform: translate(-50%, -50%);
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    top: -50px;
+    transform: translate(-50%, 0%);
+}
+
+.my-box h1 {
+    margin: 0;
+    padding: 0 0 20px;
+    font-size: 1.4em;
+    text-align: center;
+}
+
+.my-box p {
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+}
+
+.my-box a {
+    text-decoration: none;
+    color: #cfff8c;
+}
+
+.my-box a:hover {
+    color: #e185ff;
+}
+
+.my-box input {
+    width: 100%;
+    margin: 5px 0px 20px 0px;
+}
+
+.my-box input[type="text"],
+input[type="password"] ,
+input[type="tel"] ,
+input[type="email"] {
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    border-bottom: solid 1px #fff;
+    height: 40px;
+    font-size: 1.1em;
+    outline: none;
+}
+ 
+.my-box input[type="submit"]{
+    border: none;
+    outline: none;
+    background-color: #2a6fb0;
+    color: #fff;
+    font-size: 1.1em;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.my-box input[type="submit"]:hover{
+    cursor: pointer;
+    background-color: #37b02a;
+}
